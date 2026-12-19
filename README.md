@@ -1,6 +1,8 @@
-<h1>Priyanshu Sharan</h1>
-
-**Computer Science at BMS College of Engineering, Bengaluru · class of 2028**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg"/>
+  <img src="./assets/header-light.svg" width="100%" alt="Priyanshu Sharan. Computer Science at BMS College of Engineering, class of 2028. AI agents, ML models and mobile apps. 6 awards in 2026, 10 live demos, 27 public repos. Open to software engineering and machine learning internships."/>
+</picture>
 
 I build software end to end and then measure it. This year that meant training a 42M-parameter language model from scratch on free GPUs, writing a firewall that stops AI agents from obeying orders hidden in emails, and shipping a Flutter ride-sharing app with live GPS tracking. Six awards along the way, including 2nd place in a national NLP hackathon and Best UI/UX at Hacktoberfest Hackday 26.
 
