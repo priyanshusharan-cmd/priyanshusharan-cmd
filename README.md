@@ -6,8 +6,6 @@
   </center>
 </h1>
 
-<br/>
-
 I build software end to end and then measure it. This year that meant training a 42M-parameter language model from scratch on free GPUs, writing a firewall that stops AI agents from obeying orders hidden in emails, and shipping a Flutter ride-sharing app with live GPS tracking. Six awards along the way, including 2nd place in a national NLP hackathon and Best UI/UX at Hacktoberfest Hackday 26.
 
 I'm looking for **software engineering or machine learning internships**. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/priyanshusharan).
