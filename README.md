@@ -1,7 +1,9 @@
 <h1>
-  <b>
-    PRIYANSHU SHARAN
-  </b>
+  <center>
+    <b>
+      PRIYANSHU SHARAN
+    </b>
+  </center>
 </h1>
 
 <br/>
