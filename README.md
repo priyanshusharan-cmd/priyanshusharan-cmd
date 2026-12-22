@@ -1,8 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg"/>
-  <img src="./assets/header-light.svg" width="100%" alt="Priyanshu Sharan. Computer Science at BMS College of Engineering, class of 2028. AI agents, ML models and mobile apps. 6 awards in 2026, 10 live demos, 27 public repos. Open to software engineering and machine learning internships."/>
-</picture>
+<h1>
+  <b>
+    PRIYANSHU SHARAN
+  </b>
+</h1>
 
 <br/>
 
